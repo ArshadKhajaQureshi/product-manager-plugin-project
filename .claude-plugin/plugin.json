@@ -7,10 +7,10 @@
   "author": {
     "name": "Admiral Team",
     "email": "arshad.qureshi@koenig-solutions.com",
-    "url": "https://github.com/your-org/product-manager-plugin"
+    "url": "https://github.com/ArshadKhajaQureshi"
   },
-  "homepage": "https://github.com/your-org/product-manager-plugin",
-  "repository": "https://github.com/your-org/product-manager-plugin",
+  "homepage": "https://github.com/ArshadKhajaQureshi/product-manager-plugin-project",
+  "repository": "https://github.com/ArshadKhajaQureshi/product-manager-plugin-project",
   "license": "MIT",
   "keywords": ["products", "catalogue", "api", "management"],
   "mcpServers": {
