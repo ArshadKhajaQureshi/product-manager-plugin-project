@@ -1,0 +1,21 @@
+   {
+  "hooks": {
+   "SessionStart":[
+    {
+        "matcher": "startup|compact|resume|clear",
+        "hooks": [
+            {
+                "type":"command",
+                "command": "py",
+                "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/session_context.py"]
+
+               
+            }
+                
+
+        ]
+
+      }
+    ]
+}
+   }

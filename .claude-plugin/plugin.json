@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "product-manager-plugin-project2",
+  "displayName": "Product Manager project 2",
+  "version": "1.0.0",
+  "description": "Natural-language tools for the Product Management API. List, search, and create products from any Claude Code session.",
+  "author": {
+    "name": "Admiral Team",
+    "email": "arshad.qureshi@koenig-solutions.com",
+    "url": "https://github.com/your-org/product-manager-plugin"
+  },
+  "homepage": "https://github.com/your-org/product-manager-plugin",
+  "repository": "https://github.com/your-org/product-manager-plugin",
+  "license": "MIT",
+  "keywords": ["products", "catalogue", "api", "management"],
+  "mcpServers": {
+    "product-api": {
+      "type": "http",
+      "url": "https://product-management-api-practice.onrender.com/mcp"
+    }
+  } 
+}
